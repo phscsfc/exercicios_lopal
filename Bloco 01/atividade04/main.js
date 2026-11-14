@@ -1,19 +1,28 @@
-let valor = parseFloat(prompt("Digite o valor1 que você vai pagar: "))
-let valor1 = Math.floor(valor)
-cem1 = Math.floor((valor1 / 100))
-cem = valor1 % 100
-cin1 = Math.floor((cem / 50))
-cin = valor1 % 50
-vinte1 = Math.floor((cin / 20))
-vinte = valor1 % 20
-dez1 =Math.floor((vinte / 10))
-dez = valor1 % 10
-cinco1 = Math.floor((dez / 5))
-cinco = valor1 % 5
-dois1 = Math.floor((cinco / 2))
-dois = valor1 % 2
-um1 = Math.floor((dois / 1))
-um = valor1 % 1
+let valor = parseFloat(prompt("Digite o valor que você vai pagar: "));
+let resto = valor;
+
+let cem1 = Math.floor(resto / 100);
+resto = resto % 100;
+
+let cin1 = Math.floor(resto / 50);
+resto = resto % 50;
+
+let vinte1 = Math.floor(resto / 20);
+resto = resto % 20;
+
+let dez1 = Math.floor(resto / 10);
+resto = resto % 10;
+
+let cinco1 = Math.floor(resto / 5);
+resto = resto % 5;
+
+let dois1 = Math.floor(resto / 2);
+resto = resto % 2;
+
+let um1 = Math.floor(resto / 1);
+
+console.log(`Valor inicial: ${valor}`);
+
 if (cem1 > 0) {
     console.log(`Foram usadas ${cem1} moedas/notas de 100`);
 }
@@ -35,24 +44,3 @@ if (dois1 > 0) {
 if (um1 > 0) {
     console.log(`Foram usadas ${um1} moedas/notas de 1`);
 }
-
-// if (cem1 > 0) {
-//     console.log(`Foi usada ${cem1} moedas de 100`)
-// } else if (cin1 > 0) {
-//     console.log(`Foi usada ${cin1} moedas de 50`)
-// }
-// else if (vinte1 > 0) {
-//     console.log(`Foi usada ${vinte1} moedas de 20`)
-// }
-// else if (dez1 > 0) {
-//     console.log(`Foi usada ${dez1} moedas de 10`)
-// }
-// else if (cinco1 > 0) {
-//     console.log(`Foi usada ${cinco1} moedas de 5`)
-// }
-// else if (dois1 > 0) {
-//     console.log(`Foi usada ${dois1} moedas de 2`)
-// }
-// else if (um1 > 0) {
-//     console.log(`Foi usada ${um1} moedas de 1`)
-// }
