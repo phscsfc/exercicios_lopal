@@ -4,4 +4,4 @@ let conver = arquivo*8192
 let veloS = (conver/net).toFixed(0)
 let veloM = (veloS/60).toFixed(0)
 
-alert(`Demorará ${veloS} segundos ou ${veloM} minutos, para baixar seu arquivo`)
+console.log(`Demorará ${veloS} segundos ou ${veloM} minutos, para baixar seu arquivo`)
